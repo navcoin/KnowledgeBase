@@ -28,4 +28,4 @@ Once reviwed by the community, and any feedback has been taken care of, your pul
 
 ### Translating articles
 
-Coming soon.
+Read [How to translate a Knowledge Base article](/general-support/translate-a-knowledge-base-article/) for a step-by-step guide to adding translated articles.
